@@ -1,0 +1,26 @@
+name: NosmiAuthAndChat
+version: 1.0
+main: ru.nosmiworld.NosmiAuthAndChat
+api-version: '1.21'
+author: Nosmiworld
+softdepend: [PlaceholderAPI]
+commands:
+  register:
+    description: Регистрация аккаунта
+    aliases: [reg]
+  login:
+    description: Вход в аккаунт
+    aliases: [l]
+  changepass:
+    description: Смена пароля
+    aliases: [cp]
+  nosmiauth:
+    description: Управление плагином авторизации и чата
+    permission: nosmiauth.admin
+permissions:
+  nosmiauth.admin:
+    description: Доступ к админ-командам NosmiAuthAndChat
+    default: op
+  nosmichat.color:
+    description: Использование цветовых кодов в чате
+    default: op
