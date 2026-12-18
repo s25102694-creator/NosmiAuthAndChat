@@ -1,0 +1,27 @@
+auth:
+  timeout-seconds: 60
+  min-password-length: 4
+  max-password-length: 24
+  teleport-to-spawn-on-join: true
+
+chat:
+  local-radius: 100
+  # Формат локального чата (желтая L в кружке + зеленый текст)
+  local-format: "&#FFD700Ⓛ &r%prefix%&f%player% &8» &a%message%"
+  # Формат глобального чата с '!' (оранжевая G в кружке + курсив)
+  global-format: "&#FF8C00Ⓖ &r%prefix%&f%player% &8» &f&o%message%"
+  nobody-heard: "&7Вас никто не услышал рядом. Используйте &#FF8C00! &7перед сообщением для глобального чата."
+
+messages:
+  prompt-register: "&#FFAA00[Авторизация] &fЗарегистрируйтесь: &#00FF80/reg <пароль> <повтор>"
+  prompt-login: "&#FFAA00[Авторизация] &fВойдите в аккаунт: &#00FF80/login <пароль>"
+  already-logged: "&#FF0055[Авторизация] &cВы уже авторизованы!"
+  already-registered: "&#FF0055[Авторизация] &cЭтот аккаунт уже зарегистрирован! Введите &#FFAA00/login <пароль>"
+  not-registered: "&#FF0055[Авторизация] &cАккаунт не найден! Зарегистрируйтесь: &#FFAA00/reg <пароль> <повтор>"
+  passwords-mismatch: "&#FF0055[Авторизация] &cПароли не совпадают!"
+  wrong-password: "&#FF0055[Авторизация] &cНеверный пароль!"
+  short-password: "&#FF0055[Авторизация] &cПароль должен быть от %min% до %max% символов!"
+  success-register: "&#00FF80[Авторизация] &fВы успешно зарегистрировались! Приятной игры на &#FFAA00Nosmiworld&f!"
+  success-login: "&#00FF80[Авторизация] &fВы успешно вошли в аккаунт!"
+  kick-timeout: "&#FF0055[Nosmiworld]\n&fВремя на авторизацию истекло!"
+  pass-changed: "&#00FF80[Авторизация] &fПароль успешно изменён!"
